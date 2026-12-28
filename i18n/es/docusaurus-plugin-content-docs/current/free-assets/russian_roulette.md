@@ -1,14 +1,20 @@
 ---
 slug: russian-roulette
 title: Russian Roulette
-description: Probabilidades configurables, sonidos y teletransporte opcional.
+description: Configure la oportunidad de disparo, sonidos y un teletransporte opcional.
 ---
-- Encuentra el prefab en `Packages/valenvrc - Russian Roullette/Runtime` y arrástralo a tu escena.
 
-### Settings
+:::info
+Actualizado para Russian Roulette 1.2.1.
+:::
 
-- Chances : int - Habrá 1 en X probabilidades de disparar, por defecto 6 para revólver, aumentar esto hace menos probable disparar.
-- GunShot : AudioClip - Sonido que se reproduce cuando ocurre un disparo.
-- EmptyShoot : AudioClip - Sonido que se reproduce cuando no ocurre un disparo.
-- ShouldTeleport : bool - Si el jugador que es eliminado debe ser teletransportado.
-- TPPoint : transform - El punto donde el jugador eliminado será teletransportado.
+1. Añadir **Russian Roulette** del [catálogo VPM de Valen](https://valenvrc.com/).
+2. Abra `Packages/com.valenvrc.russian_roullette/Runtime` y arrastre el prefab de ruleta suministrado a la escena.
+
+| Ajuste | Función |
+| --- | --- |
+| Chances | Con `X`, cada uso tiene una probabilidad de disparo de 1 entre `X`. El valor predeterminado del revólver es `6`. |
+| Gun Shot | Sonido del disparo. |
+| Empty Shoot | Sonido usado cuando no dispara. |
+| Should Teleport | Teletransporta al jugador local afectado después de un disparo. |
+| TP Point | Destino utilizado cuando se activa el teletransporte. |

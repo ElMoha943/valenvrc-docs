@@ -2,86 +2,73 @@
 sidebar_position: 0
 slug: /
 title: Bienvenue
-description: Cette page contient la documentation pour mes assets et systèmes. C'est un projet maintenu par la communauté.
+description: Documentation des assets et systèmes ValenVRC maintenue par la communauté.
 ---
-:::warning
-La langue principale de ce guide est l'anglais, il est possible que la version française contienne des informations incomplètes ou obsolètes. En cas de doute, veuillez consulter le guide original.
-:::
+Documentation des assets et systèmes ValenVRC maintenue par la communauté.
 
-Cette page contient la documentation pour mes assets et systèmes. C'est un projet maintenu par la communauté.
+## Premiers pas
 
-## Étapes Communes
+Ces étapes et prérequis sont communs à mes assets.
 
-Pour commencer, voici quelques étapes communes et exigences pour tous mes assets.
+### Exigences en matière de connaissances
 
-### Prérequis de Connaissances
+Pour installer et modifier les assets, vous devez connaître les bases de l’éditeur Unity et de son interface.
 
-Veuillez noter que les assets nécessitent une compréhension minimale de l'éditeur Unity et de son interface pour l'installation et la modification.
+Recherchez les paquets installés sous `Packages/` dans la fenêtre Project de Unity.
 
-Mes assets sont distribués en tant que **Packages**, ils se trouvent donc dans le dossier `"Packages/"` et non dans le dossier `"Assets/"`.
+![Dossier des paquets](/img/docs/welcome/packages-folder.png)
 
-![Packages Folder](/img/docs/welcome/packages-folder.png)
+Si un paquet manque, cliquez sur l’œil en haut à droite de la fenêtre Project et activez **Show Hidden Packages**.
 
-Vous devriez les voir là par défaut, mais si ce n'est pas le cas, assurez-vous que "Show Hidden Packages" est activé. Vous pouvez l'activer en utilisant le bouton en forme d'œil dans le coin supérieur droit de l'onglet projet.
+![Afficher les paquets masqués](/img/docs/welcome/show-hidden-packages.png)
 
-![Show Hidden Packages Button](/img/docs/welcome/show-hidden-packages.png)
+La plupart des prefabs se trouvent dans le dossier `Runtime/` du paquet.
 
-Les prefabs se trouvent généralement dans le dossier `"Runtime/"`.
+### Exigences relatives à l'installation
 
-### Prérequis Pour l'Installation
+- Vérifiez les versions compatibles de Unity et du SDK VRChat Worlds sur la page d’installation de chaque asset.
+- La plupart des assets nécessitent [ValenCommons](./valencommons/install).
 
-- Tous mes assets sont testés en utilisant les dernières versions d'Unity et SDK supportées par VRChat
-  - Actuellement ces versions sont 2022.3.22f1 et 3.9.0
-- La plupart de mes assets nécessitent également la dernière version de mes bibliothèques gratuites [ValenCommons](./category/valencommons/)
+### Mise à jour à partir d'une ancienne version
 
-### Mise à jour depuis une ancienne version
+Sauvegardez votre projet et examinez les notes de sortie avant de supprimer les fichiers. Une installation propre préserve généralement les paramètres de la scène, mais les changements de rupture peuvent nécessiter une reconfiguration.
 
-:::danger
-Si vous mettez à jour depuis une *version très ancienne*, vérifiez si vous avez un dossier appelé "ValeStuff" dans le dossier Assets. Si vous l'avez, supprimez les dossiers "Public Scripts" et "[ASSET NAME]" de celui-ci.
-:::
-
-Lors de la mise à jour depuis une ancienne version, il est conseillé d'effectuer ce que j'appelle une **Installation Propre** :
-
-- **Sauvegardez votre configuration !**
-- Supprimez **le dossier complet** du package que vous installez.
-- Installez la nouvelle version.
-- Assurez-vous également d'effectuer une installation propre de valencommons et de toute autre dépendance.
-
-Ce processus *devrait* conserver votre configuration dans la plupart des cas car elle est stockée dans les prefabs de la hiérarchie et non dans les fichiers. Cependant, certaines versions peuvent inclure des changements importants, vous devez donc toujours consulter les notes de patch.
+1. Pour une ancienne installation dans `Assets/ValeStuff`, supprimez l’ancien dossier **Public Scripts** et celui de l’asset à mettre à jour.
+2. Supprimer l'ancien dossier de paquetage.
+3. Réinstaller ValenCommons et toutes les autres dépendances, puis installer le nouveau paquet.
 
 :::tip
-Mes assets utilisent le [Versionnage Sémantique](https://semver.org/) donc vous pouvez avoir une idée générale de si une version contient des changements importants simplement en regardant son numéro de version.
+La [gestion sémantique des versions](https://semver.org/) permet de repérer les mises à jour susceptibles d’introduire des incompatibilités.
 :::
 
-### Activation de Licence
+### Activation des licences
 
-Tous mes assets payants utilisent un système de licences. Lorsque vous obtenez votre asset de Jinxyy ou Gumroad, vous obtenez une **Clé de Licence** que vous pouvez utiliser pour activer l'asset dans Unity. Pour ce faire, allez à :
-`valenvrc/LicenseManager` dans la barre supérieure.
+Pour les assets payants, retrouvez votre clé de licence sur Jinxxy ou Gumroad et ouvrez `valenvrc/LicenseManager` dans Unity.
 
-![topbar menu](/img/docs/welcome/topbar-menu.png)
+![menu de la barre supérieure](/img/docs/welcome/topbar-menu.png)
 
-Une fois que vous ouvrez le Gestionnaire de Licences, il vous sera demandé de vous connecter à votre Panneau de Contrôle VRChat si vous ne l'avez pas déjà fait. Ensuite, vous devriez voir le compte Unity/VRChat que vous utilisez suivi du menu pour activer votre licence. Vous devrez choisir une **Boutique** et un **Produit**, puis appuyer sur **Verify License**.
+Si nécessaire, connectez-vous dans le panneau de contrôle VRChat. Vérifiez votre compte, sélectionnez **Store** et **Product**, saisissez votre clé et cliquez sur **Verify License**.
 
-![License Manager](/img/docs/welcome/license-manager.png)
+![Gestionnaire de licences](/img/docs/welcome/license-manager.png)
 
-:::warning[]
-Les licences sont liées au premier compte VRChat sur lequel elles sont activées. Les licences ne sont pas transférables.
+:::warning
+Les licences sont liées au premier compte VRChat utilisé pour l’activation et ne sont pas transférables.
 :::
 
-:::note[]
-Jinxxy utilise la licence complète, pas la courte !
+:::note
+Utilisez la clé Jinxxy complète.
 :::
 
 ***
 
-## Contribuer
+## Contribution
 
-Cette page est construite avec [Docusaurus](http://docusaurus.io/). Si vous souhaitez contribuer, n'hésitez pas à ouvrir une pull request sur le [Dépôt Github](https://github.com/ElMoha943/valenvrc-docs). Veuillez suivre les directives et tester localement. Nous recherchons activement de l'aide pour localiser la documentation dans d'autres langues !
+Pour proposer une correction ou une traduction, suivez les consignes du [dépôt GitHub](https://github.com/ElMoha943/valenvrc-docs), testez en local et ouvrez une pull request.
 
-## Support
+## Assistance
 
-Si vous avez besoin d'aide, veuillez contacter mon **[Serveur Discord](https://discord.gg/MyVeCdx6QE)**. Ne m'envoyez pas de messages directs ou de demandes d'ami sur Discord ou d'autres réseaux sociaux pour demander du support.
+Demandez du soutien sur [Discord](https://discord.gg/MyVeCdx6QE). Veuillez éviter les messages directs et les demandes d'amis.
 
-Le support n'est pas inclus. Toute assistance fournie est offerte volontairement, de bonne foi et pendant le temps libre. Tout support donné sera strictement sur l'asset lui-même et non sur Unity. Si vous avez des erreurs non liées qui vous empêchent d'utiliser correctement les assets, je ne peux pas garantir que je pourrai vous aider.
+L’assistance est bénévole et limitée à l’asset lui-même. Elle ne couvre pas les problèmes généraux de Unity.
 
-Le support n'est fourni qu'aux clients vérifiés qui ont acheté mes assets. Si vous avez acheté un prefab/monde qui utilise mes assets, le créateur à qui vous l'avez acheté est responsable de vous assister.
+L’assistance est réservée aux clients vérifiés. Si vous avez acheté un monde ou un prefab contenant un asset, contactez son créateur.

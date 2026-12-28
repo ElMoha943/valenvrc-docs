@@ -1,17 +1,30 @@
 ---
 slug: avatar-enforcer
-title: Avatar_Enforcer
-description: Contrôlez quel avatar vos joueurs utilisent dans votre carte !
+title: Avatar Enforcer
+description: Exiger un avatar configuré pendant qu'un utilisateur est dans le monde.
 ---
-- Trouvez le prefab dans `Packages/valenvrc - AvatarEnforcer/Runtime` et glissez-le dans votre scène.
-- Assignez votre piédestal d'avatar au paramètre "Pedestal".
 
-### Settings
+:::info
+Mise à jour pour Avatar Enforcer 1.2.0.
+:::
 
-- DebugMode : bool - Affiche des messages supplémentaires dans la console.
-- ChangeOnJoin : bool - Si l'avatar du joueur doit être changé vers l'avatar cible lors de la connexion à l'instance.
-- ChangeOnAvatarChange : bool - Si l'avatar du joueur doit être changé vers l'avatar cible lors du changement d'avatar.
-- ChangeOnEnable : bool - Si l'avatar du joueur doit être changé vers l'avatar cible lors de l'activation de ce gameobject.
-- MasterBypass : bool - Si true, le master de l'instance ignorera l'avatar forcé.
-- Whitelist : string[] - Liste des noms d'utilisateur qui ignoreront l'avatar forcé.
-- Pedestal : VRCAvatarPedestal - Avatar à utiliser comme avatar forcé.
+## Installer
+
+1. Importez le fichier `.unitypackage` de Avatar Enforcer dans votre projet.
+2. Repérez `Packages/com.valenvrc.avatar_enforcer/Runtime/AvatarEnforcer.prefab`.
+3. Faites glisser le prefab dans la scène.
+4. Attribuer le piédestal d'avatar qui contient l'avatar requis.
+
+## Paramètres
+
+| Paramètre | Fonction |
+| --- | --- |
+| Debug Mode | Imprime des messages diagnostiques supplémentaires. |
+| Change On Join | Applique l'avatar de piédestal lorsque l'utilisateur local se joint. |
+| Change On Avatar Change | Réapplique après que l'utilisateur local change d'avatar. |
+| Change On Enable | S'applique lorsque le composant devient activé. |
+| Master Bypass | Exempte le maître d'instance actuel. |
+| Whitelist | Affichage exact des noms exemptés de l'exécution. |
+| Pedestal | `VRCAvatarPedestal` qui définit l'avatar requis. |
+
+Les noms d’affichage sont sensibles à la casse.

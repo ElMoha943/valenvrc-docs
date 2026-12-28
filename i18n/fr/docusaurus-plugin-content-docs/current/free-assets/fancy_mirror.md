@@ -1,13 +1,19 @@
 ---
 slug: fancy-mirror
 title: Fancy Mirror
-description: Un miroir simple à glisser-déposer avec de nombreuses fonctionnalités et effets visuels !
+description: Configurez le prefab de miroir activé à distance libre.
 ---
-- Trouvez le prefab dans `Packages/valenvrc - Mirror/Runtime` et glissez-le dans votre scène.
-- Redimensionnez le miroir depuis le gameobject "Mirrors" pour qu'il s'adapte à votre mur.
-- Redimensionnez le gameobject "Detection" pour déterminer la zone où le miroir s'active automatiquement.
-- Désactivez/Supprimez le mesh renderer dans le gameobject "Detection".
+
+:::info
+Mise à jour pour Fancy Mirror 1.0.4.
+:::
+
+1. Ajouter **Fancy Mirror** de la [catalogue VPM de Valen](https://valenvrc.com/).
+2. Repérez `Packages/com.valenvrc.mirror/Runtime/ValEasyMirror.prefab`.
+3. Faites glisser le prefab dans la scène.
+4. Redimensionner l'objet **Mirrors** pour l'adapter à la surface.
+5. Redimensionner **Detection** pour définir la zone d'activation locale, puis masquer ou supprimer son rendu de configuration seulement.
 
 :::warning
-Assurez-vous que "Mirrors" reste désactivé après avoir fini d'éditer ou le toggle du trigger sera inversé !
+Laisser **Mirrors** inactive avant le téléchargement. Le déclencheur de détection bascule cet état de départ.
 :::

@@ -14,9 +14,9 @@ Vous avez un objet vide/manquant quelque part dans la configuration. Recherchez 
 
 ![Missing Reference Example](/img/docs/troubleshooting/missing-reference-example.png)
 
-## Cannot find definition for X are you missing a reference?
+## Définition ou référence d’assembly manquante
 
-Ceci est causé car le script a besoin d'une dépendance qui vous manque. Vérifiez deux fois que vous utilisez la dernière version de tout (y compris vrchat sdk et la version d'unity supportée). Si vous avez la dépendance installée, il se peut que vous n'ayez pas correctement mis à jour votre asset, effectuez une installation propre de l'asset et de ses dépendances.
+Ceci est causé car le script a besoin d'une dépendance qui vous manque. Vérifiez deux fois que vous utilisez la dernière version de tout (y compris VRChat SDK et la version d'unity supportée). Si vous avez la dépendance installée, il se peut que vous n'ayez pas correctement mis à jour votre asset, effectuez une installation propre de l'asset et de ses dépendances.
 
 ## Ne peut pas Compiler/Mettre à jour
 
@@ -38,7 +38,7 @@ Personnellement, je recommande de ne pas utiliser la fonction multibuild du sdk 
 ## Débogage en Jeu
 
 :::info
-Vrchat a récemment annoncé de nouvelles DebugUIs en cours de développement, cette information peut être obsolète.
+VRChat a récemment annoncé de nouvelles DebugUIs en cours de développement, cette information peut être obsolète.
 :::
 
 Dans Steam, naviguez vers VRChat et faites un clic droit -> Propriétés ; allez dans l'onglet "Général" et sous Options de lancement, ajoutez ce qui suit dans le champ de texte :
@@ -49,7 +49,8 @@ Dans Steam, naviguez vers VRChat et faites un clic droit -> Propriétés ; allez
 
 Une fois que vous avez ajouté les paramètres, ouvrez vrchat en **mode bureau** et entrez la combinaison de touches suivante :
 `R Shift + ~ + 1 - 9`
--# généralement nous nous intéressons à la Console, qui est le numéro 3.
+
+Utilisez **3** pour ouvrir la console.
 
 :::note
 Notez que cela ne fonctionne pas avec le pavé numérique, seulement avec les chiffres du clavier. Le menu de débogage ne fonctionne que si vous êtes le créateur du monde, ou si le monde a le débogage activé dans les paramètres de téléchargement.

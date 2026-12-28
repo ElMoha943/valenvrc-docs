@@ -14,7 +14,7 @@ Thank you for your interest in contributing to the ValenVRC documentation! This 
 
 ### Prerequisites
 
-- Node.js (v18 or higher)
+- Node.js (v20 or higher)
 - Git
 - A text editor (VS Code recommended)
 
@@ -25,7 +25,7 @@ Thank you for your interest in contributing to the ValenVRC documentation! This 
 
    ```bash
    git clone https://github.com/YOUR-USERNAME/valenvrc-docs.git
-   cd valenvrc-docs/my-website
+   cd valenvrc-docs
    ```
 
 3. Install dependencies:

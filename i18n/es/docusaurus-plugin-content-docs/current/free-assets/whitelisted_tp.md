@@ -1,20 +1,24 @@
 ---
 slug: whitelisted-tp
 title: Whitelisted TP
-description: Teletransporte simple de arrastrar y soltar con lista blanca opcional.
+description: Configure una interacción libre o active el teletransporte con una lista de nombres opcional.
 ---
-- Encuentra el prefab en `Packages/valenvrc - WhitelistedTP/Runtime` y arrástralo a tu escena.
-- Mueve el gameobject "Destination" al punto donde quieres que tu jugador sea teletransportado.
-- Opcionalmente activa "Use Whitelist" y agrega los nombres de usuario de las personas que deseas que puedan usar el botón de teletransporte.
 
-:::tip
-Puedes adjuntar el script WhitelistedTP a cualquier gameobject para usar botones de teletransporte personalizados u objetos de teletransporte. Solo asegúrate de que el objeto tenga un collider o la interacción no funcionará.
+:::info
+Actualizado para Whitelisted TP 1.3.0.
 :::
 
-### Settings
+1. Añadir **Whitelisted TP** del [catálogo VPM de Valen](https://valenvrc.com/).
+2. Busca `Packages/com.valenvrc.whitelistedtp/Runtime`.
+3. Elija `WhitelistedTP.prefab` para una interacción o `WhitelistedTPTrigger.prefab` para un área de disparo.
+4. Mueva **Destination** a la posición de destino.
 
-- UseWhitelist : bool - Si el teletransporte debe verificar si el jugador está en la lista blanca, si está desactivado funciona como un teletransporte normal.
-- MasterBypass : bool - Si es true, el master de la instancia puede usar el teletransporte incluso si no está en la lista blanca.
-- OwnerBypass : bool - Si es true, la persona que abrió la instancia puede usar el teletransporte incluso si no está en la lista blanca.
-- Destination : transform - Punto donde el usuario será teletransportado.
-- Whitelist : string[] - Lista de nombres que están en la lista blanca.
+| Ajuste | Función |
+| --- | --- |
+| Use Whitelist | Requiere un nombre de visualización permitido o bypass habilitado. |
+| Whitelist | Nombres visibles autorizados, respetando mayúsculas y minúsculas. |
+| Master Bypass | Permite el maestro de instancia actual. |
+| Owner Bypass | Permite el acceso al propietario de red del GameObject de teletransporte. No comprueba quién es el propietario de la instancia. |
+| Destination | Posición y rotación aplicada al jugador local. |
+
+Para una interacción personalizada, coloque `WhitelistedTP` en un objeto con un colisionador. Para un área, utilice `WhitelistedTPTrigger` con un colisionador de trigger.

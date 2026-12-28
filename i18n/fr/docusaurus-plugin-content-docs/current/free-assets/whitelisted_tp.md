@@ -1,20 +1,24 @@
 ---
 slug: whitelisted-tp
 title: Whitelisted TP
-description: Téléportation simple à glisser-déposer avec liste blanche optionnelle.
+description: Configurer une interaction libre ou déclencher un téléport avec une liste de noms optionnelle.
 ---
-- Trouvez le prefab dans `Packages/valenvrc - WhitelistedTP/Runtime` et glissez-le dans votre scène.
-- Déplacez le gameobject "Destination" au point où vous voulez que votre joueur soit téléporté.
-- Activez optionnellement "Use Whitelist" et ajoutez les noms d'utilisateur des personnes que vous souhaitez pouvoir utiliser le bouton de téléportation.
 
-:::tip
-Vous pouvez attacher le script WhitelistedTP à n'importe quel gameobject pour utiliser des boutons de téléportation personnalisés ou des objets de téléportation. Assurez-vous simplement que l'objet a un collider ou l'interaction ne fonctionnera pas.
+:::info
+Mise à jour pour Whitelisted TP 1.3.0.
 :::
 
-### Settings
+1. Ajouter **Whitelisted TP** de la [catalogue VPM de Valen](https://valenvrc.com/).
+2. Repérez `Packages/com.valenvrc.whitelistedtp/Runtime`.
+3. Choisissez `WhitelistedTP.prefab` pour une interaction ou `WhitelistedTPTrigger.prefab` pour une zone de déclenchement.
+4. Déplacer **Destination** vers la position cible.
 
-- UseWhitelist : bool - Si la téléportation doit vérifier si le joueur est dans la liste blanche, si désactivé fonctionne comme une téléportation normale.
-- MasterBypass : bool - Si true, le master de l'instance peut utiliser la téléportation même s'il n'est pas dans la liste blanche.
-- OwnerBypass : bool - Si true, la personne qui a ouvert l'instance peut utiliser la téléportation même si elle n'est pas dans la liste blanche.
-- Destination : transform - Point où l'utilisateur sera téléporté.
-- Whitelist : string[] - Liste de noms qui sont dans la liste blanche.
+| Paramètre | Fonction |
+| --- | --- |
+| Use Whitelist | Nécessite un nom d'affichage autorisé ou un contournement activé. |
+| Whitelist | Noms d’affichage autorisés, en respectant la casse. |
+| Master Bypass | Permet le maître d'instance actuel. |
+| Owner Bypass | Autorise le propriétaire réseau du GameObject de téléportation. Le propriétaire de l’instance n’est pas vérifié. |
+| Destination | Position et rotation appliquées au joueur local. |
+
+Pour une interaction personnalisée, placez `WhitelistedTP` sur un objet avec un collider. Pour une zone, utilisez `WhitelistedTPTrigger` avec un collder de déclenchement.

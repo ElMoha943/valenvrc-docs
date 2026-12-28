@@ -3,7 +3,7 @@
 
 Welcome to the official documentation repository for ValenVRC assets and systems. This documentation covers installation guides, configuration options, API references, and troubleshooting for all ValenVRC products.
 
-This documentation site is built with [Docusaurus](https://docusaurus.io/) and its maintained by the community.
+This documentation site is built with [Docusaurus](https://docusaurus.io/) and is maintained by the community.
 
 🌐 **Live Site:** [docs.valenvrc.com](https://docs.valenvrc.com)
 

@@ -27,8 +27,9 @@ Install [ValenCommons](./valencommons/install) first.
 | Launch Sound | Optional local launch sound. |
 
 :::tip
-Enable Scene view gizmos to preview the calculated arc. 
+Enable Scene view gizmos to preview the calculated arc.
 :::
+
 :::note
 Players retain air control, so their final landing point can differ.
 :::

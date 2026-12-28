@@ -14,9 +14,9 @@ Tienes un objeto vacío/faltante en alguna parte de la configuración. Busca cos
 
 ![Missing Reference Example](/img/docs/troubleshooting/missing-reference-example.png)
 
-## Cannot find definition for X are you missing a reference?
+## Falta una definición o referencia de ensamblado
 
-Esto es causado porque el script necesita una dependencia que te falta. Verifica dos veces que estés usando la última versión de todo (incluyendo vrchat sdk y la versión de unity soportada). Si tienes la dependencia instalada puede ser que no actualizaste correctamente tu asset, haz una instalación limpia tanto del asset como de sus dependencias.
+Esto es causado porque el script necesita una dependencia que te falta. Verifica dos veces que estés usando la última versión de todo (incluyendo VRChat SDK y la versión de unity soportada). Si tienes la dependencia instalada puede ser que no actualizaste correctamente tu asset, haz una instalación limpia tanto del asset como de sus dependencias.
 
 ## No puede Compilar/Actualizar
 
@@ -38,7 +38,7 @@ Personalmente recomiendo no usar la función multibuild del sdk y en su lugar co
 ## Depuración en el Juego
 
 :::info
-Vrchat anunció recientemente nuevas DebugUIs en las que se está trabajando, esta información puede estar desactualizada.
+VRChat anunció recientemente nuevas DebugUIs en las que se está trabajando, esta información puede estar desactualizada.
 :::
 
 En Steam, navega a VRChat y haz clic derecho -> Propiedades; ve a la pestaña "General" y bajo Opciones de lanzamiento, agrega lo siguiente en el campo de texto:
@@ -49,7 +49,8 @@ En Steam, navega a VRChat y haz clic derecho -> Propiedades; ve a la pestaña "G
 
 Una vez que agregaste los parámetros abre vrchat en **modo escritorio** e ingresa la siguiente combinación de teclas:
 `R Shift + ~ + 1 - 9`
--# usualmente nos interesa la Consola, que es el número 3.
+
+Usa **3** para abrir la consola.
 
 :::note
 Nota, esto no funciona con el teclado numérico, solo con los números del teclado. El menú de depuración solo funciona si eres el creador del mundo, o el mundo tiene la depuración habilitada en la configuración de subida.

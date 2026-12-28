@@ -3,6 +3,6 @@
   "position": 3,
   "link": {
     "type": "generated-index",
-    "description": "Un panneau qui permet aux utilisateurs désignés de vérifier/dévérifier des personnes"
+    "description": "Attribuez les rôles Verified, VIP et Security avec des commandes synchronisées."
   }
 }

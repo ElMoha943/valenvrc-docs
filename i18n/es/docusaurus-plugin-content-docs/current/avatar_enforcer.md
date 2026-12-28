@@ -1,17 +1,30 @@
 ---
 slug: avatar-enforcer
-title: Avatar_Enforcer
-description: ¡Controla qué avatar usan tus jugadores en tu mapa!
+title: Avatar Enforcer
+description: Requiere un avatar configurado mientras un usuario está en el mundo.
 ---
-- Encuentra el prefab en `Packages/valenvrc - AvatarEnforcer/Runtime` y arrástralo a tu escena.
-- Asigna tu pedestal de avatar a la configuración "Pedestal".
 
-### Settings
+:::info
+Actualizado para Avatar Enforcer 1.2.0.
+:::
 
-- DebugMode : bool - Imprime mensajes adicionales en la consola.
-- ChangeOnJoin : bool - Si el avatar del jugador debe cambiarse al avatar objetivo al unirse a la instancia.
-- ChangeOnAvatarChange : bool - Si el avatar del jugador debe cambiarse al avatar objetivo al cambiar de avatar.
-- ChangeOnEnable : bool - Si el avatar del jugador debe cambiarse al avatar objetivo al habilitar este gameobject.
-- MasterBypass : bool - Si es true, el master de la instancia ignorará el avatar forzado.
-- Whitelist : string[] - Lista de nombres de usuario que ignorarán el avatar forzado.
-- Pedestal : VRCAvatarPedestal - Avatar a usar como avatar forzado.
+## Instalar
+
+1. Importa el archivo `.unitypackage` de Avatar Enforcer en tu proyecto.
+2. Busca `Packages/com.valenvrc.avatar_enforcer/Runtime/AvatarEnforcer.prefab`.
+3. Arrastra el prefab a la escena.
+4. Asignar el pedestal de avatar que contiene el avatar requerido.
+
+## Configuración
+
+| Ajuste | Función |
+| --- | --- |
+| Debug Mode | Imprime mensajes de diagnóstico adicionales. |
+| Change On Join | Aplica el avatar pedestal cuando el usuario local se une. |
+| Change On Avatar Change | Reaplicarlo después de que el usuario local cambie de avatar. |
+| Change On Enable | Se aplica cuando el componente se activa. |
+| Master Bypass | Exonera el maestro de instancia actual. |
+| Whitelist | Nombres exactos eximidos de la aplicación. |
+| Pedestal | `VRCAvatarPedestal` que define el avatar requerido. |
+
+Los nombres visibles distinguen mayúsculas y minúsculas.

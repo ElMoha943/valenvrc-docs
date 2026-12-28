@@ -3,6 +3,6 @@
   "position": 3,
   "link": {
     "type": "generated-index",
-    "description": "Système de gestion des événements de danse et des participants"
+    "description": "Gérez les files de danseurs, les accès du personnel et les compteurs de danses synchronisés."
   }
 }

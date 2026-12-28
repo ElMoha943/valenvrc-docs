@@ -1,16 +1,29 @@
 ---
 slug: counter
 title: Counter
-description: Compteur facile à utiliser pour votre monde !
+description: Affiche une valeur non négative synchronisée avec des chiffres à sept segments.
 ---
-- Trouvez le prefab dans `Packages/valenvrc - Counter/Runtime` et glissez-le dans votre scène.
 
-### Settings
+:::info
+Mise à jour pour Counter 1.1.0.
+:::
 
-- InstantIncrement : bool - Désactive l'animation et définit instantanément l'affichage à la valeur cible lors d'un changement.
-- InputField : TextMeshProUGUI - Texte du champ de saisie à partir duquel prendre la valeur.
-- SevenSegParents : GameObject - Objet parent des chiffres individuels, ne devrait pas être modifié.
+## Prérequis
 
-### Changer le nombre de chiffres
+Installez d’abord [ValenCommons](./valencommons/install).
 
-Le script détecte automatiquement le nombre de chiffres et limite sa valeur en conséquence, pour le changer, allez simplement au gameobject "Digits" et ajoutez/supprimez plus de chiffres en copiant/collant.
+## Installer
+
+1. Importez le fichier `.unitypackage` de Counter dans votre projet.
+2. Repérez `Packages/com.valenvrc.counter/Runtime/7SegCounter.prefab`.
+3. Faites glisser le prefab dans la scène.
+
+## Paramètres
+
+| Paramètre | Fonction |
+| --- | --- |
+| Instant Increment | Mise à jour immédiate de chaque chiffre. Lorsque désactivé, l'affichage compte vers la cible une étape par image. |
+| Input Field | `TMP_InputField` lire par `UpdateValue()`. |
+| Seven Seg Parents | Parent contenant les objets numériques. |
+
+`UpdateValue()` bloque la valeur synchronisée de zéro à la plus grande valeur que les chiffres disponibles peuvent afficher. Dupliquer ou supprimer les enfants à chiffres pour changer cette plage, puis les garder dans l'ordre le moins significatif à la plus significative.

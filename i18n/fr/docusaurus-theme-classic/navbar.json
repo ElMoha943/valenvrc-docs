@@ -1,0 +1,11 @@
+{
+  "item.label.Documentation": {
+    "message": "Documentation"
+  },
+  "item.label.Terms of Service": {
+    "message": "Conditions d’utilisation"
+  },
+  "item.label.Privacy Policy": {
+    "message": "Politique de confidentialité"
+  }
+}

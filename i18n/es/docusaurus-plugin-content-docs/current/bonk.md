@@ -1,23 +1,33 @@
 ---
 slug: bonk
 title: Bonk Stick
-description: ¡Bate para golpear gente y enviarlos a la cárcel horny!
+description: Teletransporta a un jugador cercano al golpear la zona de su cabeza con el objeto.
 ---
-- Encuentra el prefab en `Packages/valenvrc - Bibj/Runtime` y arrástralo a tu escena.
 
-### Settings
-
-- JailPoint : tranform - Punto donde los usuarios golpeados serán teletransportados, si es null los usuarios no serán teletransportados.
-- BonkSound : audioClip - Sonido que se reproduce cuando golpeas exitosamente a otro usuario.
-- MissSound : audioClip - Sonido que se reproduce cuando fallas (golpeas el aire, ningún usuario al alcance).
-- Distance : float - La distancia máxima que un usuario puede estar del "Hit Target" para ser considerado un golpe exitoso.
-- Hit Effect : particleSystem : Sistema de partículas opcional que se reproduce al golpear.
-- Hit Target : transform : El punto desde el cual se calcula la distancia del golpe.
-
-### Cambiar el modelo
-
-Puedes cambiar el modelo del bate por lo que quieras, solo asegúrate de que el **HitTarget** esté correctamente alineado con la punta de tu nuevo objeto y que sea hijo de él, para que se mueva con él.
-
-:::note
-Usamos el script **PickupInvoke** de valencommons para detectar cuando un jugador *usa* el pickup para enviar el evento al script Bonk.
+:::info
+Actualizado para Bonk 1.1.2.
 :::
+
+## Requisitos
+
+Instala primero [ValenCommons](./valencommons/install).
+
+## Instalar
+
+1. Importa el archivo `.unitypackage` de Bonk en tu proyecto.
+2. Busca `Packages/com.valenvrc.bonk/Runtime/Bonk.prefab`.
+3. Arrastra el prefab a la escena.
+4. Mueve **Jail Point** al destino de los jugadores golpeados.
+
+## Configuración
+
+| Ajuste | Función |
+| --- | --- |
+| Jail Point | Destino de teletransporte requerido. |
+| Bonk Sound | Sonido jugado para un éxito registrado. |
+| Miss Sound | Sonido usado por el swing check. |
+| Distance | Distancia máxima entre la cabeza de un jugador y **Hit Target**. |
+| Hit Effect | Partículas opcionales jugadas en un golpe registrado. |
+| Hit Target | Punto de detección al final del modelo mantenido. |
+
+Al cambiar el modelo, alinea **Hit Target** con el extremo de impacto y mantenlo como hijo del objeto para que se muevan juntos. El componente `PickupInvoke` envía la acción de uso a Bonk.

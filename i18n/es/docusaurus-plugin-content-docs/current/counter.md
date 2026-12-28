@@ -1,16 +1,29 @@
 ---
 slug: counter
 title: Counter
-description: ¡Contador fácil de usar para tu mundo!
+description: Muestra un valor no negativo sincronizado con dígitos de siete segmentos.
 ---
-- Encuentra el prefab en `Packages/valenvrc - Counter/Runtime` y arrástralo a tu escena.
 
-### Settings
+:::info
+Actualizado para Counter 1.1.0.
+:::
 
-- InstantIncrement : bool - Deshabilita la animación y establece instantáneamente la visualización al valor objetivo al cambiar.
-- InputField : TextMeshProUGUI - Texto del campo de entrada desde el cual tomar el valor.
-- SevenSegParents : GameObject - Objeto padre de los dígitos individuales, no debería ser cambiado.
+## Requisitos
 
-### Cambiar la cantidad de dígitos
+Instala primero [ValenCommons](./valencommons/install).
 
-El script detecta automáticamente la cantidad de dígitos y limita su valor a ella, para cambiarlo simplemente ve al gameobject "Digits" y agrega/elimina más dígitos copiando/pegando.
+## Instalar
+
+1. Importa el archivo `.unitypackage` de Counter en tu proyecto.
+2. Busca `Packages/com.valenvrc.counter/Runtime/7SegCounter.prefab`.
+3. Arrastra el prefab a la escena.
+
+## Configuración
+
+| Ajuste | Función |
+| --- | --- |
+| Instant Increment | Actualiza cada dígito inmediatamente. Cuando se desactiva, la pantalla cuenta hacia el objetivo un paso por marco. |
+| Input Field | `TMP_InputField` leído por `UpdateValue()`. |
+| Seven Seg Parents | Padre que contiene los objetos de dígito. |
+
+`UpdateValue()` abraza el valor sincronizado desde cero hasta el valor más grande que los dígitos disponibles pueden mostrar. Duplicar o eliminar hijos de dígitos para cambiar ese rango, luego mantenerlos en orden menos significativo para el orden más significativo.
